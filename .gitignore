@@ -1,0 +1,26 @@
+# ── 가상환경 · 캐시 ──
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.omc/
+.DS_Store
+
+# ── 대용량 작업물 (모델/체크포인트/머지/Unsloth 캐시 — 약 15GB) ──
+workspace/
+
+# ── 모델 산출물 ──
+*.safetensors
+*.bin
+*.gguf
+
+# ── 대용량 데이터 (GitHub 100MB 제한 초과 — 별도 전송하거나 스크립트로 재생성) ──
+data/korean_role_playing/
+data/korean_writing_style/
+data/final/
+data/final_train.jsonl
+data/task_data/step_05_merged_train.jsonl
+
+# 추적하는 것(작아서 git 에 둠):
+#   scripts/, notebooks/, data/task_data/{quest,caption,reply,manual,step_04}, data/test_set/
