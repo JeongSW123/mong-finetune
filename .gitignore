@@ -1,11 +1,24 @@
 # ── 가상환경 · 캐시 ──
 .venv/
+.venv-eval/
+.venv*/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .pytest_cache/
 .omc/
 .DS_Store
+
+# ── 시크릿 (절대 커밋 금지) ──
+.env
+.env.*
+!.env.example
+*.key
+
+# ── 압축 전송본 ──
+*.tgz
+*.tar.gz
+*.zip
 
 # ── 대용량 작업물 (모델/체크포인트/머지/Unsloth 캐시 — 약 15GB) ──
 workspace/
@@ -24,5 +37,12 @@ data/task_data/step_05_merged_train.jsonl
 # 학습셋 raw(.jsonl)는 무거우니 제외하고, 압축본(.gz)만 git 에 둔다
 data/train_medium.jsonl
 
+# ── exaone 작업공간: 대용량 데이터만 제외(코드·노트북·test_set 은 추적) ──
+exaone/data/final_train.jsonl
+exaone/data/final/
+exaone/data/korean_role_playing/
+exaone/data/korean_writing_style/
+
 # 추적하는 것(작아서 git 에 둠):
-#   scripts/, notebooks/, data/task_data/{quest,caption,reply,manual,step_04}, data/test_set/
+#   scripts/, notebooks/, exaone/{notebooks,scripts,README,requirements},
+#   data/task_data/{quest,caption,reply,manual,step_04}, data/test_set/, exaone/data/{task_data,test_set}

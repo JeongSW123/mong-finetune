@@ -1,0 +1,5 @@
+# 평가 리포트 노트북(09_eval_report.ipynb) 실행용 의존성
+ipykernel
+pandas
+matplotlib
+openai
